@@ -1,0 +1,16 @@
+class Solution {
+    /**
+     * @param {number[]} nums
+     * @return {boolean}
+     */
+    canJump(nums: number[]): boolean {
+        let goal = nums.length - 1;
+        for (let i = nums.length - 1; i >= 0; i--) {
+            if (i + nums[i] >= goal) {
+                goal = i;
+            }
+            console.log(goal);
+        }
+        return goal === 0;
+    }
+}
